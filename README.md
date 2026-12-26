@@ -45,8 +45,6 @@
 
 [![All the Mods 10: To the Sky - русский перевод · кадр 6](./06-03-middle-quest.png)](./06-03-middle-quest.png)
 
-[![All the Mods 10: To the Sky - русский перевод · кадр 7](./07-05-jei-search.png)](./07-05-jei-search.png)
-
 [![All the Mods 10: To the Sky - русский перевод · кадр 8](./08-gallery-01-ars_nouveau.png)](./08-gallery-01-ars_nouveau.png)
 
 [![All the Mods 10: To the Sky - русский перевод · кадр 9](./09-gallery-02-applied_energistics_2.png)](./09-gallery-02-applied_energistics_2.png)
